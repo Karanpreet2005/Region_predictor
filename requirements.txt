@@ -1,0 +1,9 @@
+pytesseract
+Pillow
+opencv-python
+pandas
+numpy
+plotly
+pycountry
+ethnicolr
+kaleido
